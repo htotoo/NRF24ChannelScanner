@@ -2,7 +2,7 @@
 #include <stdbool.h>
 #include <stdint.h>
 #include <furi_hal_spi.h>
-#if __has_include("momentum.h")
+#if __has_include(<momentum/momentum.h>)
 #include <momentum/momentum.h>
 #endif
 
